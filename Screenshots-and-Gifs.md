@@ -23,3 +23,6 @@
 
 ![statusline active](https://user-images.githubusercontent.com/8648891/188519923-7b743569-f341-463d-9cd0-a1c73830269e.png)
 
+# Diagnostics
+
+![op_analyze_buffer](https://user-images.githubusercontent.com/8648891/191072734-d328fc20-9fda-45ac-bffa-a2c301ec6fbe.png)
