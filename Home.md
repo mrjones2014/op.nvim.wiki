@@ -26,7 +26,7 @@ https://github.com/sourcegraph/sg.nvim
 Assuming you have a 1Password item called "Sourcegraph" with fields "token" and "endpoint":
 
 ```lua
-local output = vim.trim(require('op').get_secret('yz4q4rfnfzsvikdx4ppsze4tti', 'token,endpoint'))
+local output = vim.trim(require('op').get_secret('Sourcegraph', 'token,endpoint'))
 if output then
   error('Failed to get Sourcegraph token from 1Password')
 end
